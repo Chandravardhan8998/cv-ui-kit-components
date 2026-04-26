@@ -1,0 +1,15 @@
+{
+    "name": "button",
+    "files": [
+        {
+            "source": "button.tsx",
+            "target": "components/ui/button.tsx"
+        }
+    ],
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [
+        "react",
+        "react-native"
+    ]
+}
